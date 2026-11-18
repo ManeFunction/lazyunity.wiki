@@ -1,0 +1,1 @@
+This wiki is created to hold project images, you can find all you need in the README.md or on the main project's page.
